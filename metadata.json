@@ -1,0 +1,6 @@
+{
+  "name": "주스(JU) — 캠퍼스 재능 교환",
+  "description": "대학생을 위한 시간 포인트(TP) 기반 1:1 캠퍼스 재능 교환 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
